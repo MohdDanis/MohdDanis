@@ -125,14 +125,6 @@ Analyzed retail sales data to identify trends, product performance, customer beh
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohdDanis&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohdDanis&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## 🤝 Connect With Me
 
 📧 **Email:** [dk1325119@gmail.com](mailto:dk1325119@gmail.com)
