@@ -14,34 +14,93 @@ I work with **SQL, Python, Excel, Power BI, Tableau, and DAX** to clean, analyze
 
 ### Programming & Data Analysis
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+
+
 
 ### Databases
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+
 
 ### Business Intelligence & Visualization
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+
+
 
 ### AI & Cloud
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge)
+
+
 
 ### Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🍔 McDonald's Sales Forecasting & Demand Prediction Analysis
+
+**Excel • SQL Server • SSMS • Power BI • DAX**
+
+Developed an end-to-end sales analytics and demand forecasting project using a **15,000-row synthetic McDonald's-style sales dataset** covering **2023–2025**.
+
+The project focuses on historical sales trends, product demand, seasonal patterns, peak sales periods, and basic trend-based forecasting to support business and demand-planning decisions.
+
+**Highlights**
+
+- Cleaned and prepared a 15,025-row raw dataset and removed 25 intentional duplicate records
+- Finalized **15,000 validated sales records**
+- Performed daily, weekly, monthly, and yearly sales analysis
+- Analyzed product, category, city, store, customer, promotion, payment, and order-type performance
+- Identified seasonal patterns and peak sales periods
+- Performed Year-over-Year sales growth analysis
+- Ranked products based on demand and recent demand growth
+- Developed a **6-month trend-based sales forecast using SQL**
+- Built a **3-page Power BI dashboard**
+- Created business recommendations for inventory, staffing, procurement, and demand planning
+
+### 📊 Key Results
+
+| Metric              |  Result |
+| :------------------ | ------: |
+| Total Sales         |  ₹6.96M |
+| Total Orders        |  15,000 |
+| Units Sold          |  50,539 |
+| Average Order Value | ₹464.29 |
+| Latest YoY Growth   |   1.65% |
+| Top Product         | Big Mac |
+| Top Category        | Burgers |
+
+🔗 [View Project](https://github.com/MohdDanis/mcdonalds-sales-forecasting-analysis)
+
+---
+
+### 📦 Supply Chain & Inventory Analysis
+
+**Excel • SQL • Power BI • DAX**
+
+Developed an end-to-end supply chain and inventory analytics project to evaluate inventory performance, product movement, stock levels, and operational trends.
+
+**Highlights**
+
+- Cleaned and transformed supply chain and inventory data
+- Performed exploratory data analysis
+- Used SQL for data validation and business analysis
+- Created DAX measures for key inventory and performance KPIs
+- Built an interactive Power BI dashboard
+- Analyzed product and inventory performance
+- Identified operational patterns and areas requiring attention
+- Converted raw operational data into actionable business insights
+- Presented recommendations to support inventory and supply chain decision-making
+
+🔗 [View Project](PASTE-YOUR-PROJECT-3-GITHUB-LINK-HERE)
+
+---
 
 ### 🛒 E-Commerce Sales Analysis
 
@@ -60,12 +119,12 @@ Analyzed **15,000 e-commerce sales records** to evaluate sales, profit, customer
 
 ### 📊 Key Results
 
-| Metric | Result |
-|---|---:|
-| Orders | 15,000 |
-| Sales | ₹49.38M |
-| Profit | ₹7.38M |
-| Profit Margin | 14.94% |
+| Metric        |  Result |
+| ------------- | ------: |
+| Orders        |  15,000 |
+| Sales         | ₹49.38M |
+| Profit        |  ₹7.38M |
+| Profit Margin |  14.94% |
 
 🔗 [View Project](https://github.com/MohdDanis/E-Commerce-Sales-Analysis)
 
@@ -127,7 +186,7 @@ Analyzed retail sales data to identify trends, product performance, customer beh
 
 ## 🤝 Connect With Me
 
-📧 **Email:** [dk1325119@gmail.com](mailto:dk1325119@gmail.com)
+📧 **Email:** dk1325119@gmail.com
 
 💼 **LinkedIn:** [Mohd Danish](https://linkedin.com/in/mohd-danish-410a063a6)
 
