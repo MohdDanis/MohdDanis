@@ -1,19 +1,38 @@
 # Mohd Danish
 
-I analyze sales, margins, and inventory to answer practical business questions. My projects use Excel to prepare transaction data, SQL Server to validate it, and DAX and Power BI to build dashboards that readers can explore by product, region, or month.
+**Aspiring Data Analyst | Excel · SQL Server · Power BI · DAX · Python**
 
-I'm looking for junior data analyst roles and analytics internships. [LinkedIn](https://linkedin.com/in/mohd-danish-410a063a6)
+I build data-driven projects that turn transaction and operational records into practical business insights, with a focus on data quality, profitability, inventory, demand forecasting and interactive dashboards.
 
-## Selected projects
+[LinkedIn](https://www.linkedin.com/in/mohd-danish-410a063a6/) · Open to junior data analyst and analytics internship opportunities
 
-| Project | What I investigated |
-| --- | --- |
-| [McDonald's-style sales forecasting](https://github.com/MohdDanis/McDonalds-Sales-Forecasting-Analysis) | Used 15,000 synthetic orders across 50 stores to study product demand. Built a six-month sales forecast from 36 months of sales history and presented it in a three-page Power BI dashboard. |
-| [Supply chain & inventory](https://github.com/MohdDanis/Supply-Chain-Inventory-Analysis) | Classified 21,726 products by stock status. The dashboard flagged 29.3% for reorder and showed another 12.6% were already out of stock. |
-| [E-commerce sales & profitability](https://github.com/MohdDanis/E-Commerce-Sales-Analysis) | Validated 15,000 unique orders in SQL Server and compared margins across categories. Electronics contributed ₹1.55 million in profit, the most of any category in the dataset. |
-| [Retail sales & profit](https://github.com/MohdDanis/Retail-sales-analysis) | Checked 8,399 transaction rows against distinct order IDs and documented a discrepancy in the workbook's order count. Built a dashboard to compare sales and profit by region and category. |
+## Featured analytics projects
 
-## Training
+| Project | Business question & evidence | Tools |
+| --- | --- | --- |
+| [APL Logistics Profitability](https://github.com/MohdDanis/APL-Logistics-Profitability) | Customer, product and market profitability across 180,519 item records; [live dashboard](https://mohddanis-apl-profitability.streamlit.app/) | Python, Streamlit |
+| [Workforce Attrition](https://github.com/MohdDanis/Workforce-Attrition-Analysis) | Cohort-level attrition patterns across 1,470 assigned records; [live dashboard](https://mohddanis-workforce-attrition.streamlit.app/) | Python, Streamlit |
+| [McDonald's-Style Sales Forecasting](https://github.com/MohdDanis/McDonalds-Sales-Forecasting-Analysis) | 15,000 synthetic orders, 36 months of sales and six-month trend forecast | Excel, SQL, Power BI |
+| [Supply Chain & Inventory](https://github.com/MohdDanis/Supply-Chain-Inventory-Analysis) | 15,000 products, ₹3.08B revenue, 19.95% stock risk; two actual Power BI report pages | Excel, Power BI, DAX |
+| [E-Commerce Sales & Profitability](https://github.com/MohdDanis/E-Commerce-Sales-Analysis) | 15,000 unique orders; ₹49.38M sales and 14.94% margin | Excel, SQL, Power BI |
+| [Retail Sales & Profit](https://github.com/MohdDanis/Retail-sales-analysis) | 8,399 transaction rows; reconciled 5,496 unique orders and analyzed regional and category performance | Excel, Power BI, DAX |
 
-- **Tata Group · Forage** — Analyzed collections risk indicators and designed a no-code predictive model in the GenAI-powered data analytics job simulation.
-- **Deloitte Australia · Forage** — Used Excel to investigate anomalies and Tableau to build a dashboard in the data analytics job simulation.
+## Technical skills
+
+- **Data preparation:** Excel, data cleaning, validation and reconciliation
+- **SQL:** SQL Server, joins, grouping, KPI queries and trend analysis
+- **Business intelligence:** Power BI, DAX measures, filters and interactive dashboards
+- **Python & reporting:** pandas, descriptive analysis and Streamlit applications
+- **Business analysis:** sales and profitability, inventory, demand forecasting and workforce metrics
+
+## Experience & training
+
+- **Unified Mentor — Data Analyst Fellowship:** educational case studies in profitability intelligence and workforce attrition.
+- **3Skill — Data Analyst Internship:** practical analytics projects and dashboard reporting.
+- **Tata Group and Deloitte Australia (Forage):** data analytics job simulations covering collections risk, data review and visualization.
+
+## Selected dashboard preview
+
+[![Supply Chain & Inventory — actual Power BI executive overview](https://raw.githubusercontent.com/MohdDanis/Supply-Chain-Inventory-Analysis/main/Supply_Chain_Inventory_Analysis_Dashboard.png)](https://github.com/MohdDanis/Supply-Chain-Inventory-Analysis)
+
+Explore the repositories above for the source files, dashboard previews, SQL and supporting reports. Case-study and synthetic datasets are labeled where applicable.
